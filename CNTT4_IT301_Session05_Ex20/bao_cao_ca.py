@@ -45,6 +45,7 @@ def summary_fast(trips, top):
             if len(latest) >= limit:
                 break
             latest.append(trip[0])
+    return total, cancelled, latest
 
 
 
